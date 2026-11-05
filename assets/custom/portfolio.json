@@ -28,11 +28,5 @@
 		"desc": "A travel agency website built on WordPress. It features a custom made responsive mobile friendly theme and integrates with Woocommerce for trip bookings. I've used a fully custom made them on this website as per clients' requirement.",
 		"link": "http://backpackersnews.co.nz",
 		"tags": [ "WordPress", "Woocommerce" ]
-	},
-	"5": {
-		"title": "Chillao - Simple Chat",
-		"desc": "A simple react native chatting application to allow shout-like chatting. Uses react native and expo framework. It also has Google Firebase Integration.",
-		"link": "https://github.com/kuasha420/Chillao",
-		"tags": [ "React Native", "Expo", "Firebase" ]
 	}
 }
