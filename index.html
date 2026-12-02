@@ -1,748 +1,470 @@
 <!DOCTYPE html>
+<!-- AGYIS: ALLOW-SHRINK -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Arafat Zahan — Principal Systems Architect & Founding Engineer</title>
-  <meta name="description" content="10+ years of engineering experience across Google Site Kit, Jasper distributed streaming, healthcare technology, and zero-to-one ventures.">
+  <title>Arafat Zahan | Engineering Dossier &amp; Resume Suite</title>
+  <meta name="description" content="Engineering dossier, 6-track resume suite, and production systems portfolio of Arafat Zahan (kuasha420).">
+  <link rel="canonical" href="https://kuasha420.github.io">
   <meta name="color-scheme" content="light dark">
-
-  <!-- Anti-FOUC Theme Initialization -->
   <script>
-    {
-      const savedTheme = localStorage.getItem("theme");
-      if (savedTheme) {
-        document.documentElement.setAttribute("data-theme", savedTheme);
-      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-        document.documentElement.setAttribute("data-theme", "dark");
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
       }
-    }
+    } catch (e) {}
   </script>
 
-  <!-- Modern Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/custom/modern.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span>Arafat Zahan</span>
-        <span class="brand-badge">Systems</span>
-      </a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#systems">Systems</a></li>
+  <a href="#main-heading" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-wordmark">Arafat Zahan</a>
+      <nav role="navigation" aria-label="Primary">
+        <ul class="nav-list">
           <li><a href="#cv-suite">Resumes</a></li>
-          <li><a href="#opensource">Open Source</a></li>
-          <li><a href="#story">Journey</a></li>
-          <li><a href="#tools">Tools</a></li>
+          <li><a href="#systems">Systems</a></li>
+          <li><a href="#opensource">Open source</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#tools">Archive</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <div class="nav-actions">
-        <a href="assets/pdf/Arafat_Zahan_Curriculum_Vitae.pdf" class="btn btn-primary btn-sm" download>
-          📄 Get CV
-        </a>
-        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
-          🌙
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="btn-quiet theme-toggle">
+          <span class="icon-to-dark">Dark<span class="visually-hidden"> theme</span></span>
+          <span class="icon-to-light">Light<span class="visually-hidden"> theme</span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- MAIN -->
   <main id="top">
-
-    <!-- HERO SECTION -->
-    <section class="hero">
+    <section class="masthead">
       <div class="container">
-        <div class="hero-grid">
+        <div class="masthead-grid">
           <div>
-            <h1 class="hero-title">
-              Architecting <span class="hero-title-accent">Resilient Systems</span> & High-Scale Platforms
-            </h1>
-            <p class="hero-subtitle">
-              Full-stack systems architect and founding engineer with 6+ years of professional engineering experience (building software since 2012) across web platform architecture, distributed media engines, and zero-to-one operational ventures. Former senior technical lead on Google Site Kit at 10up; lead architect of Jasper; co-founder of an outpatient physical rehabilitation clinic.
+            <h1 class="masthead-title" id="main-heading" tabindex="-1">Arafat Zahan</h1>
+            <p class="masthead-lead">
+              Software engineer and systems architect in Savar, Dhaka, Bangladesh (UTC+6), working across AI agent reliability, large-scale web platforms, and distributed systems. Open to remote global roles.
             </p>
-            <div class="hero-actions">
-              <a href="#cv-suite" class="btn btn-primary">
-                📑 Explore Resumes
-              </a>
-              <a href="#systems" class="btn btn-secondary">
-                ⚡ Selected Systems
-              </a>
-              <a href="https://www.linkedin.com/in/arafat-zahan-a03502394/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                💼 LinkedIn
-              </a>
-              <a href="https://github.com/kuasha420" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                🐙 GitHub
-              </a>
+            <div class="masthead-actions">
+              <a href="assets/pdf/Arafat_Zahan_Executive_Resume.pdf" class="btn-primary" download>Download executive resume</a>
+              <a href="https://kuasha.xyz">Interactive systems site</a>
+              <a href="https://github.com/kuasha420" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/arafat-zahan-a03502394/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
-          <div class="hero-avatar-wrap">
-            <img src="assets/images/me.jpg" alt="Arafat Zahan" class="hero-avatar" width="170" height="170">
-          </div>
+          <img src="assets/images/me.jpg" alt="Arafat Zahan" class="masthead-portrait" width="148" height="185" loading="eager">
         </div>
 
-        <!-- STATS BAR -->
-        <div class="stats-row">
-          <div class="stat-item">
-            <div class="stat-number">3M+</div>
-            <div class="stat-label">Websites Powered (Site Kit)</div>
+        <div class="fact-strip">
+          <div>
+            <div class="fact-value">3M+</div>
+            <div class="fact-label">Websites running Google Site Kit, with 236 merged upstream PRs</div>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">236</div>
-            <div class="stat-label">Google Site Kit Merged PRs</div>
+          <div>
+            <div class="fact-value">&gt;90%</div>
+            <div class="fact-label">Drop in streaming failures after rebuilding Jasper's audio pipeline</div>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">~7k/mo</div>
-            <div class="stat-label">NPM Package Downloads</div>
+          <div>
+            <div class="fact-value">18-person</div>
+            <div class="fact-label">Engineering and clinical team co-founded and led in Dhaka</div>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">6+ Yrs</div>
-            <div class="stat-label">Professional Experience (Since 2012)</div>
+          <div>
+            <div class="fact-value">10k+</div>
+            <div class="fact-label">Monthly downloads across maintained React Native npm packages</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ARCHITECTURAL CASE STUDIES -->
-    <section id="systems" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Featured Systems</div>
-          <h2 class="section-title">Selected Systems & Engineering Work</h2>
-          <p class="section-desc">Production platforms engineered at Google scale, distributed media infrastructure, and healthcare operations.</p>
-        </div>
-
-        <div class="case-studies-grid">
-
-          <!-- GOOGLE SITE KIT -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/google/site-kit-wp" target="_blank" rel="noopener noreferrer">
-                  Google Site Kit (google/site-kit-wp)
-                </a>
-              </h3>
-              <div class="case-role">Senior JavaScript Engineer (Technical Lead via 10up)</div>
-              <div class="case-meta">August 2021 – September 2024</div>
-            </div>
-            <p class="case-lead">
-              Dedicated core technical lead partnering directly with Google on Google’s official WordPress plugin, active on <strong>3M+ production websites</strong>.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                <strong>High-Scale Delivery:</strong> Authored and merged <strong>236 production pull requests</strong> across Google Analytics 4 (GA4), Reader Revenue Manager (RRM), AdSense, and Search Console.
-              </li>
-              <li>
-                <strong>Technical Design Documents:</strong> Authored approved design docs for <strong>User Input v2</strong> (signed off by Google Tech Lead Felix Arntz & Lead PM Mariya Moeva) delivering state persistence and Key Metrics integration; and <strong>Ad Blocking Recovery (ABR)</strong> signed off by Google PM and Evan Mattson (Associate Director of Engineering, 10up).
-              </li>
-              <li>
-                <strong>Architecture & Process:</strong> Led the Existing Tags Simplification epic (<code>createExistingTagStore</code>), instituted the team-wide <strong>Mid-Point Review</strong> process to minimize review cycles, and won the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, Iceland, 2023) for engineering excellence.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">TypeScript</span>
-              <span class="tag">React</span>
-              <span class="tag">Google Analytics 4</span>
-              <span class="tag">Jest</span>
-              <span class="tag">Visual Regression (VRT)</span>
-              <span class="tag">WordPress VIP</span>
-            </div>
-          </article>
-
-          <!-- JASPER -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/sakibtamim/Jasper" target="_blank" rel="noopener noreferrer">
-                  Jasper Media Platform (sakibtamim/Jasper)
-                </a>
-              </h3>
-              <div class="case-role">Lead Systems Architect & Co-Founder</div>
-              <div class="case-meta">2024 – Present</div>
-            </div>
-            <p class="case-lead">
-              Spearheaded architecture and core engineering for a high-resilience Discord media platform and its multi-tenant SaaS evolution.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                <strong>Externalized Streaming Pipeline:</strong> Overhauled audio streaming to withstand YouTube rate-limiting and 403 Forbidden throttling by engineering an isolated daemon integrating <code>yt-dlp</code> and <code>FFmpeg</code>, achieving a <strong>>90% reduction in stream dropouts and throttling</strong>.
-              </li>
-              <li>
-                <strong>Worker Coordination:</strong> Designed dynamic bot worker coordination, enabling multiple bot instances to stream across multiple voice channels concurrently under a unified controller.
-              </li>
-              <li>
-                <strong>Distributed Sharding & Hosted Jasper:</strong> Implemented runtime identity, sharding, and graceful drain contracts, along with per-guild concurrency leases to isolate gateway intents from worker execution; architected the logically multi-tenant SaaS control plane for zero-token community onboarding while preserving open self-hosting.
-              </li>
-              <li>
-                <strong>Interactive Web Client:</strong> Built a real-time Next.js web application (<code>apps/web</code>) with synchronized seek bars, alongside a typed Plugin SDK and checksum-tracked PostgreSQL migrations.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Fastify</span>
-              <span class="tag">yt-dlp</span>
-              <span class="tag">FFmpeg</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">Next.js 15</span>
-              <span class="tag">SaaS Control Plane</span>
-            </div>
-          </article>
-
-          <!-- MOTION MECHANICS & SUNSHINE PHYSIO -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">Motion Mechanics & Sunshine Physio</h3>
-              <div class="case-role">Co-Founder & Platform Architect (Motion Mechanics) • Lead Frontend Engineer (PSL)</div>
-              <div class="case-meta">2025 – Present</div>
-            </div>
-            <p class="case-lead">
-              Spearheaded physical healthcare operations and clinical software engineering—co-founding an outpatient rehabilitation clinic on CRP Road in Savar, and architecting fully managed client clinical systems via Purrfect Software Limited (PSL).
-            </p>
-            <ul class="case-bullets">
-              <li>
-                <strong>Motion Mechanics Clinic Launch & Ops (Oct 2025 – Sep 2026):</strong> Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, clinical space buildout, specialized medical hardware procurement, and clinical team staffing (<strong>18-person multi-disciplinary team</strong> across 3 clinical specialties: Neurology, MSK, and Paediatrics).
-              </li>
-              <li>
-                <strong>mm-website Clinical Platform:</strong> Architected proprietary clinic platform using Next.js 15, Turborepo, tRPC, Prisma ORM, PostgreSQL, TanStack Query, and Tailwind CSS with custom GCP re-auth wrappers and automated secrets deployment.
-              </li>
-              <li>
-                <strong>Sunshine Physio Platform (Sep 2026 – Present):</strong> Fully managed client project delivered via Purrfect Software Limited (<a href="https://github.com/purrfectsoft/sunshine-physio-webapp" target="_blank" rel="noopener noreferrer"><code>purrfectsoft/sunshine-physio-webapp</code></a>): clinical triage and appointment scheduling across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali).
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Purrfect Software Limited</span>
-              <span class="tag">Next.js 16</span>
-              <span class="tag">Next.js 15</span>
-              <span class="tag">Turborepo</span>
-              <span class="tag">tRPC</span>
-              <span class="tag">Prisma ORM</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">React Native / Expo</span>
-            </div>
-          </article>
-
-          <!-- PAWTHY CLI -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">Pawthy Secrets CLI (@psl-oss/pawthy)</h3>
-              <div class="case-role">Author & Maintainer</div>
-              <div class="case-meta">2025 – Present</div>
-            </div>
-            <p class="case-lead">
-              Built and open-sourced a zero-trust developer secret synchronization CLI adopted across multi-repo engineering workflows.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Implemented hexagonal architecture with DomainPorts, transactional outbox pattern, Fastify REST APIs, and Discord approval workflows.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Hexagonal Architecture</span>
-              <span class="tag">Transactional Outbox</span>
-              <span class="tag">Fastify</span>
-              <span class="tag">CLI Tooling</span>
-            </div>
-          </article>
-
-          <!-- AGYIS HARNESS -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/agyis-harness" target="_blank" rel="noopener noreferrer">
-                  Agyis Harness (kuasha420/agyis-harness)
-                </a>
-              </h3>
-              <div class="case-role">Author & Systems Architect</div>
-              <div class="case-meta">2026 – Present</div>
-            </div>
-            <p class="case-lead">
-              Enterprise extension harness and developer CLI for Google Antigravity™ with deterministic guarantees.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Engineered sub-second test benchmarks, runtime lifecycle hooks (pre/post tool execution, terminal safety guards, anti-loop heuristics), cleanroom specification verification, and zero-sudo auto-healing diagnostics.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">Shell</span>
-              <span class="tag">Developer Tooling</span>
-              <span class="tag">Cleanroom Verification</span>
-              <span class="tag">Telemetry</span>
-            </div>
-          </article>
-
-          <!-- KNOT MESH -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/knot-mesh" target="_blank" rel="noopener noreferrer">
-                  Knot Mesh (kuasha420/knot-mesh)
-                </a>
-              </h3>
-              <div class="case-role">Personal Systems Architecture</div>
-              <div class="case-meta">2025 – Present</div>
-            </div>
-            <p class="case-lead">
-              Engineered a multi-node distributed Linux/Wayland workspace mesh connecting Arch Linux desktop, laptop, and Steam Deck.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Configured KRDP Wayland virtual monitors, remote PTY execution, and Linda Tuplespace batching for seamless multi-display distributed computing across the physical mesh.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Arch Linux</span>
-              <span class="tag">KDE Plasma 6</span>
-              <span class="tag">Wayland / KRDP</span>
-              <span class="tag">PipeWire</span>
-              <span class="tag">Linda Tuplespace</span>
-            </div>
-          </article>
-
-          <!-- MISLTY MODEM SUITE -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/mislty" target="_blank" rel="noopener noreferrer">
-                  Mislty Modem Suite (kuasha420/mislty)
-                </a>
-              </h3>
-              <div class="case-role">Systems Reverse Engineering & Author</div>
-              <div class="case-meta">2025 – Present</div>
-            </div>
-            <p class="case-lead">
-              Reverse-engineered Linux desktop suite & control daemon for Qualcomm MDM9600 / Aleka UV310 4G LTE UFI modems.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Delivers sub-4s smart mode switching, out-of-band shadow telemetry, and a PipeWire 8kHz PCM narrowband cellular audio bridge native to baseband hardware.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">Qt6 / PySide6</span>
-              <span class="tag">PipeWire</span>
-              <span class="tag">D-Bus</span>
-              <span class="tag">Qualcomm Baseband</span>
-            </div>
-          </article>
-
-          <!-- PURRMISSION -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/purrmission" target="_blank" rel="noopener noreferrer">
-                  Purrmission Gateway (kuasha420/purrmission)
-                </a>
-              </h3>
-              <div class="case-role">Author & Maintainer</div>
-              <div class="case-meta">2026 – Present</div>
-            </div>
-            <p class="case-lead">
-              Discord-based multi-user approval gate with HTTP API for external automated services and agent orchestration.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Provides transactional human-in-the-loop permission evaluation, webhooks, and secure callback routing for autonomous agent pipelines.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">Discord API</span>
-              <span class="tag">Agent Governance</span>
-            </div>
-          </article>
-
-          <!-- PURR -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/purr" target="_blank" rel="noopener noreferrer">
-                  Purr App Engine (kuasha420/purr)
-                </a>
-              </h3>
-              <div class="case-role">Author & Systems Lead</div>
-              <div class="case-meta">2026 – Present</div>
-            </div>
-            <p class="case-lead">
-              Universal App Engine for Arch Linux & KDE Plasma — smart multi-source package discovery and priority installer.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Harmonizes multi-channel package resolution across native pacman, Arch User Repository (AUR), Flatpak, and AppImages with priority heuristic fallback.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">Arch Linux</span>
-              <span class="tag">KDE Plasma</span>
-              <span class="tag">Package Management</span>
-            </div>
-          </article>
-
-          <!-- IMMORTAL -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/project-immortal/immortal" target="_blank" rel="noopener noreferrer">
-                  Immortal Paladins Cleanroom (project-immortal/immortal)
-                </a>
-              </h3>
-              <div class="case-role">Systems Architect & Maintainer</div>
-              <div class="case-meta">2026 – Present</div>
-            </div>
-            <p class="case-lead">
-              Cleanroom reimplementation of Paladins: Champions of the Realm in Rust.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Engineered high-performance cleanroom game systems architecture, memory-safe network state replication, and protocol decoders.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">Rust</span>
-              <span class="tag">Distributed Networking</span>
-              <span class="tag">Cleanroom Systems</span>
-              <span class="tag">Performance</span>
-            </div>
-          </article>
-
-          <!-- PLASMA MULTISEAT KCM -->
-          <article class="case-card">
-            <div class="case-header">
-              <h3 class="case-title">
-                <a href="https://github.com/kuasha420/plasma-multiseat-kcm" target="_blank" rel="noopener noreferrer">
-                  Plasma Multiseat KCM (kuasha420/plasma-multiseat-kcm)
-                </a>
-              </h3>
-              <div class="case-role">Author</div>
-              <div class="case-meta">2026 – Present</div>
-            </div>
-            <p class="case-lead">
-              KDE Plasma 6 Multiseat KCM configuration module for workstation multi-seat management.
-            </p>
-            <ul class="case-bullets">
-              <li>
-                Native Qt6/QML control module interfacing with systemd logind for dynamic multi-seat workstation allocation and seat assignment.
-              </li>
-            </ul>
-            <div class="tags-row">
-              <span class="tag">QML</span>
-              <span class="tag">C++</span>
-              <span class="tag">CMake</span>
-              <span class="tag">KDE Plasma 6</span>
-              <span class="tag">systemd-logind</span>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- RESUMES SECTION -->
     <section id="cv-suite" class="section">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Curated Resumes</div>
-          <h2 class="section-title">Resumes & Formats</h2>
-          <p class="section-desc">Download the comprehensive Curriculum Vitae or tailored 2-page vector PDFs.</p>
-        </div>
+        <h2 class="section-heading">Resume and CV suite</h2>
+        <p class="section-intro">
+          Six ATS-friendly PDFs compiled from a single verified dossier. Pick the track closest to your team's role.
+        </p>
 
-        <div class="cv-cards-grid">
-
-          <!-- COMPREHENSIVE CURRICULUM VITAE -->
-          <div class="cv-card">
+        <div class="cv-ledger">
+          <div class="cv-row">
             <div>
-              <span class="cv-badge">Unrestricted / Full</span>
-              <h3 class="cv-title">Curriculum Vitae</h3>
-              <p class="cv-desc">
-                Comprehensive, unrestricted career document capturing all architectural systems, production projects, and open-source contributions without page limits.
-              </p>
-              <div class="cv-meta-specs">
-                A4 Vector • Exact 3 Pages A4 • Complete Dossier
-              </div>
+              <div class="cv-row-title">AI &amp; Agentic Systems Engineer</div>
+              <div class="cv-row-spec">2 pages · A4 vector PDF</div>
             </div>
-            <div class="cv-actions">
-              <a href="assets/pdf/Arafat_Zahan_Curriculum_Vitae.pdf" class="btn btn-primary btn-sm" download>
-                📥 Download PDF
-              </a>
-              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Curriculum_Vitae.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Markdown
-              </a>
+            <div class="cv-row-desc">Deterministic agent execution harnesses (Agyis Harness), cost-predictable delegation, and human-in-the-loop approval gates (Purrmission).</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_AI_Engineer_CV.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_AI_Engineer_CV.md" target="_blank" rel="noopener noreferrer">Markdown</a>
             </div>
           </div>
 
-          <!-- SYSTEMS ARCHITECT CV -->
-          <div class="cv-card">
+          <div class="cv-row">
             <div>
-              <span class="cv-badge">Principal / Systems</span>
-              <h3 class="cv-title">Systems Architect CV</h3>
-              <p class="cv-desc">
-                Systems architecture profile detailing Google Site Kit technical leadership, Jasper media infrastructure, clinic co-founding, and open-source packages.
-              </p>
-              <div class="cv-meta-specs">
-                A4 Vector • Exact 2 Pages A4 • Clean Format
-              </div>
+              <div class="cv-row-title">Principal Systems Architect</div>
+              <div class="cv-row-spec">2 pages · A4 vector PDF</div>
             </div>
-            <div class="cv-actions">
-              <a href="assets/pdf/Arafat_Zahan_Systems_Architect_CV.pdf" class="btn btn-primary btn-sm" download>
-                📥 Download PDF
-              </a>
-              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Systems_Architect_CV.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Markdown
-              </a>
+            <div class="cv-row-desc">Google Site Kit upstream leadership, Jasper audio streaming daemon, Hosted Jasper SaaS, cleanroom Rust emulation, and Linux internals.</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_Systems_Architect_CV.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Systems_Architect_CV.md" target="_blank" rel="noopener noreferrer">Markdown</a>
             </div>
           </div>
 
-          <!-- STAFF FULL-STACK CV -->
-          <div class="cv-card">
+          <div class="cv-row">
             <div>
-              <span class="cv-badge">Staff / Platform</span>
-              <h3 class="cv-title">Staff Full-Stack CV</h3>
-              <p class="cv-desc">
-                Targeted for Web Platform & Staff Full-Stack roles: Next.js (15/16), Turborepo, tRPC, React Native, Node.js microservices, sharding, and high-scale plugin architectures.
-              </p>
-              <div class="cv-meta-specs">
-                A4 Vector • Exact 2 Pages A4 • Clean Format
-              </div>
+              <div class="cv-row-title">Staff Full-Stack &amp; Web Platform</div>
+              <div class="cv-row-spec">2 pages · A4 vector PDF</div>
             </div>
-            <div class="cv-actions">
-              <a href="assets/pdf/Arafat_Zahan_Staff_FullStack_CV.pdf" class="btn btn-primary btn-sm" download>
-                📥 Download PDF
-              </a>
-              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Staff_FullStack_CV.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Markdown
-              </a>
+            <div class="cv-row-desc">TypeScript, React, Next.js, React Native / Expo, Tauri desktop apps, and maintained open-source React Native UI libraries.</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_Staff_FullStack_CV.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Staff_FullStack_CV.md" target="_blank" rel="noopener noreferrer">Markdown</a>
             </div>
           </div>
 
-          <!-- FOUNDING ENGINEER CV -->
-          <div class="cv-card">
+          <div class="cv-row">
             <div>
-              <span class="cv-badge">Founding / Startup</span>
-              <h3 class="cv-title">Founding Engineer CV</h3>
-              <p class="cv-desc">
-                Targeted for 0-to-1 startup leadership: physical outpatient clinic launch, paperless clinical platforms, real-time media systems, and hands-on cross-functional execution.
-              </p>
-              <div class="cv-meta-specs">
-                A4 Vector • Exact 2 Pages A4 • Clean Format
-              </div>
+              <div class="cv-row-title">Founding Engineer &amp; Head of Eng</div>
+              <div class="cv-row-spec">2 pages · A4 vector PDF</div>
             </div>
-            <div class="cv-actions">
-              <a href="assets/pdf/Arafat_Zahan_Founding_Engineer_CV.pdf" class="btn btn-primary btn-sm" download>
-                📥 Download PDF
-              </a>
-              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Founding_Engineer_CV.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                Markdown
-              </a>
+            <div class="cv-row-desc">0-to-1 execution across an 18-person team, physical clinic launch, paperless clinical platforms, and multi-tenant SaaS.</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_Founding_Engineer_CV.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Founding_Engineer_CV.md" target="_blank" rel="noopener noreferrer">Markdown</a>
             </div>
           </div>
 
+          <div class="cv-row">
+            <div>
+              <div class="cv-row-title">Executive 1-Page ATS Resume</div>
+              <div class="cv-row-spec">1 page · A4 vector PDF</div>
+            </div>
+            <div class="cv-row-desc">Single-page summary built for rapid executive and technical recruiter screening across AI, systems, and full-stack roles.</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_Executive_Resume.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Executive_Resume.md" target="_blank" rel="noopener noreferrer">Markdown</a>
+            </div>
+          </div>
+
+          <div class="cv-row">
+            <div>
+              <div class="cv-row-title">Comprehensive Curriculum Vitae</div>
+              <div class="cv-row-spec">3 pages · A4 vector PDF</div>
+            </div>
+            <div class="cv-row-desc">Complete 2012-to-Present career chronicle covering every system, 3 Google design docs, instruction tenure, and training.</div>
+            <div class="cv-row-links">
+              <a href="assets/pdf/Arafat_Zahan_Curriculum_Vitae.pdf" class="btn-primary" download>Download PDF</a>
+              <a href="https://github.com/kuasha420/cv-monorepo/blob/main/Arafat_Zahan_Curriculum_Vitae.md" target="_blank" rel="noopener noreferrer">Markdown</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- OPEN SOURCE -->
+    <section id="systems" class="section">
+      <div class="container">
+        <h2 class="section-heading">Selected production systems</h2>
+        <p class="section-intro">
+          Core platforms built across AI agent infrastructure, Google-scale web engineering, distributed media streaming, and clinical operations.
+        </p>
+
+        <div class="systems-list">
+          <article class="system-item">
+            <div>
+              <div class="system-title"><a href="https://github.com/kuasha420/agyis-harness" target="_blank" rel="noopener noreferrer">Agyis Harness (kuasha420/agyis-harness)</a></div>
+              <div class="system-role">Author &amp; Architect</div>
+              <div class="system-dates">Python · Shell</div>
+            </div>
+            <div>
+              <p class="system-lead">Deterministic runtime harness that keeps autonomous coding agents reliable, observable, and cost-predictable.</p>
+              <ul class="system-bullets">
+                <li><strong>Context &amp; Loop Control:</strong> Audited real agent sessions to cut noisy command output by more than half while preserving error traces verbatim, and built loop breakers that catch repeated failing tool calls.</li>
+                <li><strong>Cost-Efficient Delegation:</strong> Diagnosed a 2.6x to 4x custom-agent quota penalty upstream and replaced custom agent files with reusable role playbooks running at standard 1x cost.</li>
+                <li><strong>Observability &amp; Completion Gates:</strong> Built a live trajectory debugger, cross-session handoff protocol, and completion checks that gate work on passing project tests.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="system-item">
+            <div>
+              <div class="system-title"><a href="https://github.com/google/site-kit-wp" target="_blank" rel="noopener noreferrer">Google Site Kit (google/site-kit-wp)</a></div>
+              <div class="system-role">Senior JavaScript Engineer (Tech Lead via 10up)</div>
+              <div class="system-dates">Aug 2021 to Sep 2024</div>
+            </div>
+            <div>
+              <p class="system-lead">Dedicated technical lead partnering directly with Google on Google's official WordPress plugin active on 3M+ production websites.</p>
+              <ul class="system-bullets">
+                <li><strong>Upstream Product Delivery:</strong> Authored 236 merged pull requests across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.</li>
+                <li><strong>Canonical Design Docs:</strong> Authored User Input v2 (approved by Google Tech Lead &amp; PM), Ad Blocking Recovery with visual regression testing, and Existing Tags Simplification.</li>
+                <li><strong>Recognition:</strong> Instituted the team-wide Mid-Point Review process and won the 10up Summit "Uppie" Award (Reykjavik, Iceland, May 2023).</li>
+              </ul>
+              <div class="system-stack">TypeScript · React · WordPress · Jest</div>
+            </div>
+          </article>
+
+          <article class="system-item">
+            <div>
+              <div class="system-title"><a href="https://github.com/sakibtamim/Jasper" target="_blank" rel="noopener noreferrer">Jasper Media Platform (sakibtamim/Jasper)</a></div>
+              <div class="system-role">Lead Systems Architect &amp; Co-Founder</div>
+              <div class="system-dates">2024 to Present</div>
+            </div>
+            <div>
+              <p class="system-lead">Discord audio streaming engine and Hosted Jasper multi-tenant SaaS control plane with zero-DevOps onboarding.</p>
+              <ul class="system-bullets">
+                <li><strong>Streaming Daemon:</strong> Rebuilt audio extraction around an isolated <code>yt-dlp</code> and <code>FFmpeg</code> daemon, cutting stream dropouts and upstream throttling by &gt;90%.</li>
+                <li><strong>Multi-Tenant SaaS &amp; Web:</strong> Designed worker coordination, concurrency leases, a real-time Next.js web player with synchronized seek bars, and a typed Plugin SDK.</li>
+              </ul>
+              <div class="system-stack">TypeScript · Fastify · yt-dlp · FFmpeg · PostgreSQL · Next.js</div>
+            </div>
+          </article>
+
+          <article class="system-item">
+            <div>
+              <div class="system-title">Motion Mechanics &amp; Sunshine Physio</div>
+              <div class="system-role">Co-Founder &amp; Platform Architect / Lead Frontend</div>
+              <div class="system-dates">Oct 2025 to Present</div>
+            </div>
+            <div>
+              <p class="system-lead">Outpatient physical rehabilitation clinic launch on CRP Road, Savar (18-person cross-disciplinary team) paired with paperless clinical platforms.</p>
+              <ul class="system-bullets">
+                <li><strong>Motion Mechanics (Oct 2025 to Sep 2026):</strong> Co-managed lease, buildout, medical hardware procurement, and 3 clinical specialties while building the clinic's paperless scheduling and patient records platform.</li>
+                <li><strong>Sunshine Physio (Sep 2026 to Present):</strong> Managed client engagement via Purrfect Software Limited delivering a bilingual (English/Bengali) clinical triage and booking app across web and mobile.</li>
+              </ul>
+              <div class="system-stack">Next.js · tRPC · Prisma · Drizzle · PostgreSQL · React Native / Expo</div>
+            </div>
+          </article>
+
+          <article class="system-item">
+            <div>
+              <div class="system-title"><a href="https://github.com/kuasha420/purrmission" target="_blank" rel="noopener noreferrer">Purrmission &amp; @psl-oss/pawthy</a></div>
+              <div class="system-role">Author &amp; Maintainer</div>
+              <div class="system-dates">2025 to Present</div>
+            </div>
+            <div>
+              <p class="system-lead">Discord-based multi-user human-in-the-loop approval gate and zero-trust developer secret sync CLI for automated services and AI agents.</p>
+              <ul class="system-bullets">
+                <li><strong>Custody &amp; Auditability:</strong> Encrypted secret and 2FA/TOTP custody with Guardian approval chains and an HTTP API for external services.</li>
+              </ul>
+              <div class="system-stack">TypeScript · Fastify · Prisma · Discord API</div>
+            </div>
+          </article>
+        </div>
+
+        <table class="directory-table" aria-label="Systems and hardware projects index">
+          <thead>
+            <tr>
+              <th scope="col">Project</th>
+              <th scope="col">Focus</th>
+              <th scope="col">What it does</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/kuasha420/knot-mesh" target="_blank" rel="noopener noreferrer">knot-mesh</a></td>
+              <td>Linux / Wayland</td>
+              <td>Distributed Arch Linux and KDE Plasma workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote commands.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/project-immortal/immortal" target="_blank" rel="noopener noreferrer">immortal</a></td>
+              <td>Rust</td>
+              <td>Cleanroom reimplementation and server emulator for Paladins: Champions of the Realm.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/mislty" target="_blank" rel="noopener noreferrer">mislty</a></td>
+              <td>Linux / PipeWire</td>
+              <td>Reverse-engineered Linux desktop suite and daemon for Qualcomm 4G LTE modems with fast mode switching and a PipeWire baseband voice bridge.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/antigravity-arch" target="_blank" rel="noopener noreferrer">antigravity-arch</a></td>
+              <td>Arch Linux</td>
+              <td>Native Arch Linux packaging and local repository sync suite for Google Antigravity.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/purr" target="_blank" rel="noopener noreferrer">purr</a></td>
+              <td>Arch Linux</td>
+              <td>Unified multi-source app discovery and priority installer across Pacman, AUR, Flatpak, and AppImage.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/jimha" target="_blank" rel="noopener noreferrer">jimha</a></td>
+              <td>Tauri / Svelte</td>
+              <td>Toddler-safe fullscreen sensory playground with native PipeWire audio, evolved from a Linux hardware input shield.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/plasma-multiseat-kcm" target="_blank" rel="noopener noreferrer">plasma-multiseat-kcm</a></td>
+              <td>QML / C++</td>
+              <td>KDE Plasma configuration module for multi-seat workstation hardware allocation and seat isolation.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/kuasha420/tamagui-mcp" target="_blank" rel="noopener noreferrer">tamagui-mcp</a></td>
+              <td>MCP Server</td>
+              <td>Model Context Protocol documentation and codebase server for Tamagui.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="opensource" class="section">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Community & Packages</div>
-          <h2 class="section-title">Open Source Ecosystem</h2>
-          <p class="section-desc">Libraries and tools authored and maintained for the developer ecosystem.</p>
-        </div>
+        <h2 class="section-heading">Open source npm packages</h2>
+        <p class="section-intro">
+          Maintained React Native and React packages generating 10k+ monthly npm downloads across mobile and web apps.
+        </p>
 
-        <div class="oss-grid">
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://www.npmjs.com/package/react-native-paper-phone-number-input" target="_blank" rel="noopener noreferrer" class="oss-name">
-                react-native-paper-phone-number-input
-              </a>
-              <span class="oss-badge">~4,100 / mo</span>
-            </div>
-            <p class="oss-desc">Standard international phone number input with search, flag emoji rendering, and E.164 validation for React Native Paper.</p>
-          </div>
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://www.npmjs.com/package/react-native-paper-toast" target="_blank" rel="noopener noreferrer" class="oss-name">
-                react-native-paper-toast
-              </a>
-              <span class="oss-badge">~2,140 / mo</span>
-            </div>
-            <p class="oss-desc">Imperative toast notifications component with seamless Material Design integration for cross-platform mobile apps.</p>
-          </div>
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://www.npmjs.com/package/react-native-paper-alerts" target="_blank" rel="noopener noreferrer" class="oss-name">
-                react-native-paper-alerts
-              </a>
-              <span class="oss-badge">~520 / mo</span>
-            </div>
-            <p class="oss-desc">Cross-platform imperative alert and prompt dialogs built for iOS, Android, and Web with zero boilerplate.</p>
-          </div>
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://www.npmjs.com/package/mst-persistent-store" target="_blank" rel="noopener noreferrer" class="oss-name">
-                mst-persistent-store
-              </a>
-              <span class="oss-badge">~240 / mo</span>
-            </div>
-            <p class="oss-desc">Persistent MobX-State-Tree store provider and custom hooks for React and React Native ecosystems.</p>
-          </div>
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://github.com/kuasha420/jimha" target="_blank" rel="noopener noreferrer" class="oss-name">
-                jimha (Tactile Input Shield)
-              </a>
-              <span class="oss-badge">Linux / evdev</span>
-            </div>
-            <p class="oss-desc">Linux evdev input interceptor for child hardware isolation in Python, protecting host systems while providing sensory feedback.</p>
-          </div>
-
-          <div class="oss-card">
-            <div class="oss-header">
-              <a href="https://aur.archlinux.org/packages/antigravity-manager-bin" target="_blank" rel="noopener noreferrer" class="oss-name">
-                antigravity-manager-bin
-              </a>
-              <span class="oss-badge">Arch AUR</span>
-            </div>
-            <p class="oss-desc">Package maintainer on the Arch User Repository (AUR) for Antigravity desktop tools.</p>
-          </div>
-
-        </div>
+        <table class="directory-table" aria-label="Published npm packages">
+          <thead>
+            <tr>
+              <th scope="col">Package</th>
+              <th scope="col">Description</th>
+              <th scope="col">Registry</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://www.npmjs.com/package/react-native-paper-phone-number-input" target="_blank" rel="noopener noreferrer"><code>react-native-paper-phone-number-input</code></a></td>
+              <td>International phone number input with search modal, E.164 formatting, and country flag picker for React Native Paper.</td>
+              <td class="metric">npm</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.npmjs.com/package/react-native-paper-toast" target="_blank" rel="noopener noreferrer"><code>react-native-paper-toast</code></a></td>
+              <td>Imperative toast notification engine, context provider, and custom consumer hook.</td>
+              <td class="metric">npm</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.npmjs.com/package/react-native-paper-alerts" target="_blank" rel="noopener noreferrer"><code>react-native-paper-alerts</code></a></td>
+              <td>Cross-platform imperative alert and confirmation prompt dialogs for iOS, Android, and Web.</td>
+              <td class="metric">npm</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.npmjs.com/package/mst-persistent-store" target="_blank" rel="noopener noreferrer"><code>mst-persistent-store</code></a></td>
+              <td>Persistent MobX-State-Tree store provider and consumer hooks for React and React Native.</td>
+              <td class="metric">npm</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <!-- HUMAN STORY & CHICKENTECH -->
     <section id="story" class="section">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Human Dimensions</div>
-          <h2 class="section-title">The Journey & The Horizon</h2>
-          <p class="section-desc">Engineering is about solving hard problems, honouring commitments, and building things that matter.</p>
-        </div>
-
-        <div class="story-block">
-          <div class="story-content">
+        <h2 class="section-heading">The journey and the horizon</h2>
+        <div class="story-grid">
+          <div class="story-prose">
             <p>
-              My journey began in 2012 as an inquisitive teenager in Savar exploring Linux kernels, web servers, and open-source software. After earning a <strong>4-Year Diploma in Computer Technology</strong> (conferred 2017) and completing comprehensive Red Hat (RHCE curriculum) and Cisco (CCNA curriculum) systems training, I entered the industry with a commitment to unyielding technical curiosity.
+              My journey began in 2012 as a teenager in Savar exploring Linux kernels, bare-metal servers, and WordPress plugins. After earning a 4-Year Diploma in Computer Technology (conferred 2017) and completing Red Hat (RHCE curriculum) and Cisco (CCNA curriculum) systems training at IT Bangla Limited, I taught at Savar Digital Polytechnic Institute before joining Star IT Limited and later 10up.
             </p>
             <p>
-              Along the way, life brought defining priorities: during my university degree, I chose to pause after 6 of 10 semesters to ensure my wife Rehola could complete her own Computer Science & Engineering degree without interruption through pregnancy and motherhood, as we welcomed our daughter <strong>JimHa</strong>. Balancing intense production delivery at 10up with family education crystallized my pragmatic approach to systems: building things that genuinely endure under real-world pressure.
+              During my B.Sc. in Computer Science and Engineering at European University of Bangladesh, I chose to pause after completing 6 of 10 semesters so my wife Rehola could finish her own CSE degree uninterrupted while we welcomed our daughter JimHa. Balancing production delivery on Google Site Kit with family education shaped how I engineer: build software that holds up under real-world pressure.
             </p>
-            <p>
-              From architecting design documents for <strong>Google Site Kit</strong> in Reykjavik, Iceland, to pouring concrete and configuring treatment beds for <strong>Motion Mechanics</strong> on CRP Road, I approach every challenge with direct hands-on execution.
-            </p>
-
-            <div class="chickentech-callout">
-              <div class="chickentech-title">
-                <span>🐔</span> The Long-Term Horizon: ChickenTech
-              </div>
-              <div class="chickentech-text">
-                Before retiring to a modern, technologically enhanced, free-range chicken farm—<strong>ChickenTech</strong>—where I plan to deploy distributed edge sensor networks, automated microclimates, and solar-backed monitoring systems, I remain dedicated to solving high-stakes architectural challenges for world-class engineering teams.
-              </div>
-            </div>
           </div>
+          <aside class="horizon-note">
+            <h3>The long-term horizon: ChickenTech</h3>
+            <p>
+              Long-term, I plan to build ChickenTech, a free-range precision agriculture farm powered by distributed edge sensors and solar-backed microclimate automation. Today, my focus is AI tooling, web platforms, and systems engineering.
+            </p>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- PRESERVED TOOLS DRAWER -->
     <section id="tools" class="section">
       <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Interactive Archives</div>
-          <h2 class="section-title">Legacy Tools & Infographics</h2>
-          <p class="section-desc">Preserved standalone interactive web tools, clinical simulators, and analytical reports.</p>
-        </div>
+        <h2 class="section-heading">Preserved interactive archive</h2>
+        <p class="section-intro">
+          Standalone interactive web tools, clinical simulators, and analytical reports preserved from earlier engineering work.
+        </p>
 
-        <div class="tools-grid">
-          <a href="mm-patient-flow.html" class="tool-card">
-            <div class="tool-title">Motion Mechanics Patient Flow Simulator</div>
-            <div class="tool-desc">Interactive clinical care workflow and triage queue modeling tool.</div>
+        <div class="archive-grid">
+          <a href="mm-patient-flow.html" class="archive-link">
+            <div class="archive-title">Motion Mechanics Patient Flow Simulator</div>
+            <div class="archive-desc">Interactive clinical care workflow and triage queue modeling tool.</div>
           </a>
-          <a href="invest.html" class="tool-card">
-            <div class="tool-title">Financial Investment Platform</div>
-            <div class="tool-desc">Asset allocation, risk profiling, and portfolio return calculators.</div>
+          <a href="invest.html" class="archive-link">
+            <div class="archive-title">Financial Investment Platform</div>
+            <div class="archive-desc">Asset allocation, risk profiling, and portfolio return calculators.</div>
           </a>
-          <a href="constitution-bn-infographic.html" class="tool-card">
-            <div class="tool-title">Bangladesh Constitution Infographic</div>
-            <div class="tool-desc">Visual historical exploration and articles breakdown of Bangladesh's constitution.</div>
+          <a href="constitution-bn-infographic.html" class="archive-link">
+            <div class="archive-title">Bangladesh Constitution Infographic</div>
+            <div class="archive-desc">Visual historical exploration and articles breakdown of Bangladesh's constitution.</div>
           </a>
-          <a href="ppp-detailed.html" class="tool-card">
-            <div class="tool-title">Purchasing Power Parity Analysis</div>
-            <div class="tool-desc">Detailed macroeconomic comparative analysis of global purchasing parity.</div>
+          <a href="ppp-detailed.html" class="archive-link">
+            <div class="archive-title">Purchasing Power Parity Analysis</div>
+            <div class="archive-desc">Comparative macroeconomic analysis of global purchasing parity.</div>
           </a>
-          <a href="game.html" class="tool-card">
-            <div class="tool-title">Canvas Interactive Game</div>
-            <div class="tool-desc">Experimental HTML5 Canvas game prototype.</div>
+          <a href="game.html" class="archive-link">
+            <div class="archive-title">Canvas Interactive Game</div>
+            <div class="archive-desc">Experimental HTML5 Canvas game prototype.</div>
           </a>
-          <a href="report.html" class="tool-card">
-            <div class="tool-title">Analytical Research Reports</div>
-            <div class="tool-desc">Consolidated research briefings and interactive data visualizations.</div>
+          <a href="report.html" class="archive-link">
+            <div class="archive-title">Analytical Research Reports</div>
+            <div class="archive-desc">Consolidated research briefings and interactive data visualizations.</div>
           </a>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
-  <footer id="contact" class="footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Arafat Zahan</strong> • Savar, Dhaka, Bangladesh<br>
-        <span style="font-size: 0.82rem; color: var(--text-tertiary);">
-          📧 <a href="mailto:kuasha420@gmail.com">kuasha420@gmail.com</a> • 📞 +880 1841 832 034
-        </span>
+  <footer id="contact" class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-coords">
+        <strong>Arafat Zahan</strong>
+        <p>Savar, Dhaka, Bangladesh (UTC+6) · Open to Remote Global</p>
+        <p><a href="mailto:kuasha420@gmail.com">kuasha420@gmail.com</a> · +880 1841 832 034</p>
       </div>
-      <ul class="footer-links">
+      <ul class="footer-nav">
         <li><a href="https://kuasha.xyz">kuasha.xyz</a></li>
         <li><a href="https://www.linkedin.com/in/arafat-zahan-a03502394/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/kuasha420">GitHub</a></li>
-        <li><a href="https://github.com/kuasha420/cv-monorepo">CV Monorepo</a></li>
-        <li><a href="https://www.npmjs.com/~kuasha420">NPM</a></li>
+        <li><a href="https://github.com/kuasha420" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://github.com/kuasha420/cv-monorepo" target="_blank" rel="noopener noreferrer">CV Monorepo</a></li>
+        <li><a href="https://www.npmjs.com/~kuasha420" target="_blank" rel="noopener noreferrer">npm</a></li>
       </ul>
     </div>
   </footer>
 
-  <!-- Theme Script -->
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const toggleBtn = document.getElementById('theme-toggle');
-      const getTheme = () => document.documentElement.getAttribute('data-theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.addEventListener("DOMContentLoaded", () => {
+      const btn = document.getElementById("theme-toggle");
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      const darkMedia = window.matchMedia("(prefers-color-scheme: dark)");
 
-      const updateIcon = (theme) => {
-        if (toggleBtn) {
-          toggleBtn.innerHTML = theme === 'dark' ? '☀️' : '🌙';
-        }
+      const getRendered = () => {
+        const c = meta?.content || "light dark";
+        if (c === "light" || c === "dark") return c;
+        return darkMedia.matches ? "dark" : "light";
       };
 
-      updateIcon(getTheme());
+      btn?.addEventListener("click", () => {
+        const target = getRendered() === "dark" ? "light" : "dark";
+        const system = darkMedia.matches ? "dark" : "light";
+        try {
+          if (target === system) {
+            localStorage.removeItem("color-scheme");
+            if (meta) meta.content = "light dark";
+          } else {
+            localStorage.setItem("color-scheme", target);
+            if (meta) meta.content = target;
+          }
+        } catch (e) {
+          if (meta) meta.content = target;
+        }
+      });
 
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', () => {
-          const nextTheme = getTheme() === 'dark' ? 'light' : 'dark';
-          document.documentElement.setAttribute('data-theme', nextTheme);
-          localStorage.setItem('theme', nextTheme);
-          updateIcon(nextTheme);
-        });
-      }
+      window.addEventListener("storage", (e) => {
+        if (e.key === "color-scheme" && meta) {
+          meta.content = e.newValue === "light" || e.newValue === "dark" ? e.newValue : "light dark";
+        }
+      });
     });
   </script>
-
 </body>
 </html>
